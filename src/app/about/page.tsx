@@ -14,8 +14,8 @@ export default function AboutPage() {
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
         <div className="relative aspect-[4/5] overflow-hidden bg-surface">
           <Image
-            src="/images/floral-cake.svg"
-            alt="A floral celebration cake from Cassie's Customs"
+            src="/images/products/about-baker.jpg"
+            alt="Cassie in her New Baltimore kitchen with a fresh homemade bake"
             fill
             className="object-cover"
             sizes="(max-width: 1024px) 100vw, 50vw"

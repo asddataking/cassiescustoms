@@ -2,13 +2,13 @@ import Image from "next/image";
 import { SOCIAL_LINKS } from "@/lib/social";
 
 const shots = [
-  "/images/cupcakes.svg",
-  "/images/cookies.svg",
-  "/images/celebration-cake.svg",
-  "/images/treat-box.svg",
-  "/images/vanilla-cake.svg",
-  "/images/brownies.svg",
-  "/images/sugar-cookies.svg",
+  "/images/products/cupcakes-market.jpg",
+  "/images/products/cupcakes-box-assorted.jpg",
+  "/images/products/croissants-box.jpg",
+  "/images/products/cupcakes-packaged-rows.jpg",
+  "/images/products/croissants-closeup.jpg",
+  "/images/products/cupcakes-pistachio-box.jpg",
+  "/images/products/cupcakes-display.jpg",
 ];
 
 export function InstagramFeed() {
@@ -18,14 +18,14 @@ export function InstagramFeed() {
         <div className="mb-8 text-center">
           <h2 className="section-title">Follow Along on Facebook</h2>
           <p className="mt-3 text-sm text-muted">
-            A peek at recent bakes —{" "}
+            Real bakes from Cassie&apos;s Customs —{" "}
             <a
               href={SOCIAL_LINKS.facebook.href}
               target="_blank"
               rel="noreferrer"
               className="text-accent hover:underline"
             >
-              follow Cassie&apos;s Customs on Facebook
+              see more on Facebook
             </a>
             .
           </p>

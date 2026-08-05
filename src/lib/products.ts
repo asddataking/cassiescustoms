@@ -41,7 +41,7 @@ export const products: Product[] = [
     shortDescription: "A dozen soft cupcakes with swirl frosting.",
     description:
       "A dozen bakery-style cupcakes made from scratch in Cassie’s home kitchen. Choose your cake and frosting flavors — perfect for birthdays, office treats, or just because.",
-    images: ["/images/cupcakes.svg"],
+    images: ["/images/products/cupcakes-box-assorted.jpg", "/images/products/cupcakes-boxed.jpg"],
     options: [
       {
         id: "flavor",
@@ -85,7 +85,7 @@ export const products: Product[] = [
       },
     ],
     leadTimeDays: 2,
-    featured: true,
+    featured: false,
     serves: "6–12 people",
   },
   {
@@ -119,6 +119,69 @@ export const products: Product[] = [
     serves: "8–16+ people",
   },
   {
+    slug: "stuffed-cupcakes",
+    name: "Stuffed Cupcakes",
+    priceCad: 30,
+    category: "cupcakes",
+    shortDescription: "Signature stuffed cupcakes with gourmet fillings and toppings.",
+    description:
+      "Home of the stuffed cupcake — filled and finished with rotating gourmet toppings like pistachio chocolate, strawberry crunch, cookie butter, and more. Inquire for the current lineup.",
+    images: [
+      "/images/products/cupcakes-market.jpg",
+      "/images/products/cupcakes-display.jpg",
+      "/images/products/cupcakes-cereal-box.jpg",
+    ],
+    options: [
+      {
+        id: "quantity",
+        label: "Quantity",
+        values: ["Half dozen", "Dozen"],
+      },
+      {
+        id: "style",
+        label: "Style",
+        values: [
+          "Assorted baker’s choice",
+          "Chocolate focused",
+          "Fruity focused",
+          "Custom mix (notes)",
+        ],
+      },
+    ],
+    leadTimeDays: 3,
+    featured: true,
+    serves: "6–12 people",
+  },
+  {
+    slug: "gourmet-croissants",
+    name: "Gourmet Filled Croissants",
+    priceCad: 28,
+    category: "treat-boxes",
+    shortDescription: "Flaky croissants with cream, fruit, cookie butter, or pistachio.",
+    description:
+      "Buttery croissants finished with decadent fillings and toppings — cream & berry, cookie butter crumble, pistachio chocolate, and more. Perfect boxed for sharing.",
+    images: [
+      "/images/products/croissants-box.jpg",
+      "/images/products/croissants-closeup.jpg",
+      "/images/products/croissants-cream.jpg",
+    ],
+    options: [
+      {
+        id: "quantity",
+        label: "Quantity",
+        values: ["Half dozen", "Dozen"],
+      },
+      {
+        id: "mix",
+        label: "Mix",
+        values: ["Assorted", "Cream & berry", "Cookie butter", "Pistachio chocolate"],
+      },
+    ],
+    leadTimeDays: 2,
+    featured: true,
+    serves: "3–8 people",
+  },
+  {
     slug: "treat-boxes",
     name: "Treat Boxes",
     priceCad: 28,
@@ -126,7 +189,10 @@ export const products: Product[] = [
     shortDescription: "An assortment of cookies, bites, and mini sweets.",
     description:
       "A curated box of homemade treats — cookies, mini brownies, and seasonal bites. Ideal for gifting, hostess presents, or sharing at a small gathering.",
-    images: ["/images/treat-box.svg"],
+    images: [
+      "/images/products/cupcakes-pistachio-box.jpg",
+      "/images/products/cupcakes-box-assorted.jpg",
+    ],
     options: [
       {
         id: "size",
@@ -226,7 +292,7 @@ export const products: Product[] = [
     shortDescription: "Two dozen mini cupcakes in mixed flavors.",
     description:
       "Bite-size cupcakes with piped frosting — ideal for dessert tables and kids’ parties. Includes a mix of vanilla and chocolate unless you request otherwise.",
-    images: ["/images/mini-cupcakes.svg"],
+    images: ["/images/products/cupcakes-packaged-3.jpg"],
     options: [
       {
         id: "mix",

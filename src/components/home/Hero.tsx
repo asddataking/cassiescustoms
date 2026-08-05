@@ -27,8 +27,8 @@ export function Hero() {
         </div>
         <div className="animate-fade-in relative aspect-[4/5] overflow-hidden bg-surface md:aspect-[5/6]">
           <Image
-            src="/images/hero-cake.svg"
-            alt="Tall chocolate drip celebration cake on a dark cake stand"
+            src="/images/products/cupcakes-market.jpg"
+            alt="Assorted Cassie's Customs cupcakes packaged and ready for pickup"
             fill
             priority
             className="object-cover"

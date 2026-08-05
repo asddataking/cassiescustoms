@@ -8,8 +8,8 @@ export function SplitCtas() {
         <article className="grid overflow-hidden bg-surface md:grid-cols-2">
           <div className="relative min-h-[240px]">
             <Image
-              src="/images/meetup-box.svg"
-              alt="Branded treat box ready for meetup delivery"
+              src="/images/products/croissants-box.jpg"
+              alt="Boxed gourmet treats ready for meetup delivery"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 25vw"
@@ -32,8 +32,8 @@ export function SplitCtas() {
         <article className="grid overflow-hidden bg-surface md:grid-cols-2">
           <div className="relative min-h-[240px] md:order-2">
             <Image
-              src="/images/floral-cake.svg"
-              alt="White floral celebration cake"
+              src="/images/products/cupcakes-packaged-rows.jpg"
+              alt="Rows of custom Cassie's Customs cupcakes"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 25vw"
