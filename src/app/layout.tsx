@@ -66,6 +66,26 @@ export const metadata: Metadata = {
   },
 };
 
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  name: "Cassie's Customs",
+  description: siteDescription,
+  url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  image: "/brand/og-share.png",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "New Baltimore",
+    addressRegion: "MI",
+    addressCountry: "US",
+  },
+  areaServed: ["St. Clair County, MI", "Northern Macomb County, MI"],
+  sameAs: [
+    "https://www.facebook.com/cassiescustoms99",
+    "https://instagram.com/cassies.customs",
+  ],
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -73,6 +93,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${montserrat.variable} ${playfair.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationJsonLd),
+          }}
+        />
         <AnnouncementBar />
         <Header />
         <main className="flex-1">{children}</main>

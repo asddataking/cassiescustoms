@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Logo } from "@/components/layout/AnnouncementBar";
+import { SOCIAL_LINKS } from "@/lib/social";
 
 export function FooterCta() {
   return (
@@ -74,14 +75,29 @@ export function Footer() {
               <li>Based in New Baltimore, MI — not a walk-in shop</li>
               <li>Meetup delivery across St. Clair &amp; Northern Macomb</li>
               <li>No online checkout — inquire and Cassie follows up</li>
+            </ul>
+            <p className="mt-5 mb-3 text-[0.65rem] font-semibold tracking-[0.16em] text-muted uppercase">
+              Follow
+            </p>
+            <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  href="https://instagram.com/cassies.customs"
+                  href={SOCIAL_LINKS.facebook.href}
                   className="text-foreground/85 no-underline hover:text-accent"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Instagram @cassies.customs
+                  Facebook / {SOCIAL_LINKS.facebook.handle}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={SOCIAL_LINKS.instagram.href}
+                  className="text-foreground/85 no-underline hover:text-accent"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Instagram {SOCIAL_LINKS.instagram.handle}
                 </a>
               </li>
             </ul>
