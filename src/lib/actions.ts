@@ -119,7 +119,7 @@ export async function submitProductInquiry(
           html: `
             <h2>Thanks, ${escapeHtml(input.name)}!</h2>
             <p>Cassie received your inquiry <strong>${escapeHtml(reference)}</strong> about <strong>${escapeHtml(input.productName)}</strong>.</p>
-            <p>She’ll email you shortly to confirm details, pricing, payment, and a meetup drop-off in the Waterloo Region.</p>
+            <p>She’ll email you shortly to confirm details, pricing, payment, and a meetup drop-off serving St. Clair County and Northern Macomb, MI.</p>
             <p>— Cassie's Customs</p>
           `,
         });
@@ -186,7 +186,7 @@ export async function submitCustomOrder(
           html: `
             <h2>Thanks, ${escapeHtml(input.name)}!</h2>
             <p>Cassie received your custom order inquiry <strong>${escapeHtml(reference)}</strong> for your ${escapeHtml(input.occasion)}.</p>
-            <p>She’ll follow up to confirm design details, pricing, payment, and a meetup time in the Waterloo Region.</p>
+            <p>She’ll follow up to confirm design details, pricing, payment, and a meetup time serving St. Clair County and Northern Macomb, MI.</p>
             <p>— Cassie's Customs</p>
           `,
         });

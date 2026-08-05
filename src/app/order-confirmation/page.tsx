@@ -17,7 +17,7 @@ export default async function OrderConfirmationPage({ searchParams }: Props) {
   const copy =
     type === "custom"
       ? "Cassie got your custom order inquiry and will email you to talk through design, pricing, payment, and meetup details."
-      : "Cassie got your inquiry and will email you shortly to take over the sale — confirming details, payment, and your meetup drop-off in the Waterloo Region.";
+      : "Cassie got your inquiry and will email you shortly to take over the sale — confirming details, payment, and your meetup drop-off serving St. Clair County and Northern Macomb, MI.";
 
   return (
     <section className="container-site py-16 md:py-24">

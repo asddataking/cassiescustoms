@@ -50,9 +50,10 @@ export function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
-              Custom cakes, cupcakes, cookies, and treat boxes made from home in the
-              Waterloo Region. Browse the menu, send an inquiry — Cassie takes over
-              the sale and meets you with your bake.
+              Custom cakes, cupcakes, cookies, and treat boxes made from home in
+              New Baltimore, MI — serving St. Clair County and Northern Macomb.
+              Browse the menu, send an inquiry — Cassie takes over the sale and
+              meets you with your bake.
             </p>
           </div>
           <div>
@@ -83,8 +84,8 @@ export function Footer() {
               Good to know
             </p>
             <ul className="space-y-2 text-sm text-muted">
-              <li>Home-based bakery — not a walk-in shop</li>
-              <li>Meetup delivery across Waterloo Region</li>
+              <li>Based in New Baltimore, MI — not a walk-in shop</li>
+              <li>Meetup delivery across St. Clair &amp; Northern Macomb</li>
               <li>No online checkout — inquire and Cassie follows up</li>
               <li>
                 <a
@@ -105,7 +106,7 @@ export function Footer() {
               © {new Date().getFullYear()} Cassie&apos;s Customs. All rights
               reserved.
             </p>
-            <p>Made from home with love in Waterloo Region.</p>
+            <p>Made from home with love in New Baltimore, MI.</p>
           </div>
         </div>
       </footer>

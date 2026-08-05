@@ -1,6 +1,6 @@
 # Cassie's Customs
 
-Home-based custom bakery storefront for Waterloo Region. Customers browse made-to-order treats and send an inquiry — Cassie takes over the sale (pricing, payment, meetup). There is no cart, checkout, or online payment.
+Home-based custom bakery storefront based in New Baltimore, MI, serving St. Clair County and Northern Macomb. Customers browse made-to-order treats and send an inquiry — Cassie takes over the sale (pricing, payment, meetup). There is no cart, checkout, or online payment.
 
 ## Stack
 
@@ -34,7 +34,7 @@ Open [http://localhost:3000](http://localhost:3000).
 1. Customer browses `/shop` and product pages
 2. They submit an inquiry (options + contact + preferred meetup)
 3. Cassie gets an email and replies to close the sale
-4. She meets them in Waterloo Region with the bake
+4. She meets them in St. Clair County or Northern Macomb with the bake
 
 Custom cakes use `/custom-orders`. General questions use `/contact`.
 
@@ -53,4 +53,4 @@ npm run lint
 
 ## Deploy
 
-Deploy to Vercel, set the env vars above, and point the domain. Listed prices are starting points in CAD — Cassie confirms the final total.
+Deploy to Vercel, set the env vars above, and point the domain. Listed prices are starting points in USD — Cassie confirms the final total.

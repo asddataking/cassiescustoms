@@ -10,9 +10,9 @@ import { addDays, formatCad, toDateInputValue } from "@/lib/format";
 import { getDefaultOptions, type Product } from "@/lib/products";
 
 const AREAS = [
-  "Kitchener",
-  "Waterloo",
-  "Cambridge",
+  "New Baltimore",
+  "St. Clair / St. Clair Shores area",
+  "Northern Macomb (Chesterfield, New Haven, Richmond, etc.)",
   "Other (describe in notes)",
 ];
 
@@ -197,7 +197,7 @@ export function ProductInquiryPanel({ product }: { product: Product }) {
                   id="meetupArea"
                   name="meetupArea"
                   className="select"
-                  defaultValue="Waterloo"
+                  defaultValue="New Baltimore"
                 >
                   {AREAS.map((area) => (
                     <option key={area} value={area}>

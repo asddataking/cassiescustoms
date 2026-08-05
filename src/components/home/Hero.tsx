@@ -13,7 +13,8 @@ export function Hero() {
           <p className="mt-5 max-w-md text-base leading-relaxed text-muted md:text-lg">
             Cakes, cupcakes, cookies and more — made from home with quality
             ingredients and lots of care. Browse the menu, send an inquiry, and
-            Cassie takes it from there with meetup delivery in Waterloo Region.
+            Cassie takes it from there with meetup delivery from New Baltimore, MI
+            (St. Clair County &amp; Northern Macomb).
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/shop" className="btn btn-primary">

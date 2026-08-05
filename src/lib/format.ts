@@ -1,7 +1,7 @@
 export function formatCad(amount: number): string {
-  return new Intl.NumberFormat("en-CA", {
+  return new Intl.NumberFormat("en-US", {
     style: "currency",
-    currency: "CAD",
+    currency: "USD",
   }).format(amount);
 }
 
@@ -21,7 +21,7 @@ export function toDateInputValue(date: Date): string {
 
 export function formatDisplayDate(isoDate: string): string {
   const date = new Date(`${isoDate}T12:00:00`);
-  return new Intl.DateTimeFormat("en-CA", {
+  return new Intl.DateTimeFormat("en-US", {
     weekday: "short",
     month: "short",
     day: "numeric",

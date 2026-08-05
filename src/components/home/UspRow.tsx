@@ -37,7 +37,7 @@ const usps = [
   },
   {
     title: "Local Meetup Delivery",
-    body: "Cassie meets you with your order across the Waterloo Region.",
+    body: "Cassie meets you across St. Clair County and Northern Macomb, MI.",
     icon: (
       <>
         <circle

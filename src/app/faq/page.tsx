@@ -4,13 +4,13 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Lead times, meetup delivery, allergens, and how inquiries work at Cassie's Customs.",
+    "Lead times, meetup delivery, allergens, and how inquiries work at Cassie's Customs in New Baltimore, MI.",
 };
 
 const faqs = [
   {
     q: "Is this a physical bakery I can walk into?",
-    a: "No. Cassie's Customs is a home-based bakery. There is no retail storefront. You browse online, send an inquiry, and Cassie meets you with your product at an agreed location in the Waterloo Region.",
+    a: "No. Cassie's Customs is a home-based bakery in New Baltimore, MI. There is no retail storefront. You browse online, send an inquiry, and Cassie meets you with your product at an agreed location in St. Clair County or Northern Macomb.",
   },
   {
     q: "Can I check out and pay on the website?",
@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How does meetup delivery work?",
-    a: "Share a preferred meetup date and area (Kitchener, Waterloo, Cambridge, or nearby) in your inquiry. Cassie confirms a time and meeting place after reviewing your request.",
+    a: "Share a preferred meetup date and area (New Baltimore, St. Clair area, Northern Macomb communities like Chesterfield, New Haven, or Richmond, or nearby) in your inquiry. Cassie confirms a time and meeting place after reviewing your request.",
   },
   {
     q: "What are typical lead times?",
@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "Where do you deliver?",
-    a: "Meetup delivery is available across the Waterloo Region — primarily Kitchener, Waterloo, and Cambridge. If you're nearby, note that in your inquiry and Cassie will let you know if it works.",
+    a: "Meetup delivery is available from New Baltimore across St. Clair County and Northern Macomb. If you're nearby outside those areas, note that in your inquiry and Cassie will let you know if it works.",
   },
 ];
 
@@ -44,8 +44,8 @@ export default function FaqPage() {
       <div className="mx-auto max-w-3xl">
         <h1 className="font-serif text-4xl md:text-5xl">FAQ</h1>
         <p className="mt-4 text-sm text-muted md:text-base">
-          Quick answers about ordering from a home baker — inquire online, Cassie
-          handles the rest.
+          Quick answers about ordering from a home baker in New Baltimore —
+          inquire online, Cassie handles the rest.
         </p>
 
         <div className="mt-10 divide-y divide-border border-y border-border">

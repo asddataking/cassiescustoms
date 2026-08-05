@@ -18,8 +18,9 @@ export function SplitCtas() {
           <div className="flex flex-col justify-center p-8">
             <h2 className="font-serif text-2xl md:text-3xl">Local Meetup Delivery</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted">
-              This isn&apos;t a walk-in bakery. All orders are for meetup delivery in
-              the Waterloo Region — Cassie brings your order and meets you at an
+              This isn&apos;t a walk-in bakery. All orders are for meetup delivery from
+              New Baltimore, MI — serving St. Clair County and Northern Macomb.
+              Cassie brings your order and meets you at an
               agreed spot.
             </p>
             <Link href="/faq" className="btn btn-outline mt-6 self-start">

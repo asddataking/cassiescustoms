@@ -8,7 +8,7 @@ export function AnnouncementBar() {
         <span className="hidden sm:inline" aria-hidden>
           |
         </span>
-        <span>Meetup delivery in Waterloo Region</span>
+        <span>Based in New Baltimore, MI · Serving St. Clair &amp; Northern Macomb</span>
       </div>
     </div>
   );

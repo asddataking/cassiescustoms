@@ -4,7 +4,7 @@ import { CustomOrderForm } from "@/components/forms/CustomOrderForm";
 export const metadata: Metadata = {
   title: "Custom Orders",
   description:
-    "Request a custom cake or dessert for weddings, birthdays, and celebrations in Waterloo Region.",
+    "Request a custom cake or dessert for weddings, birthdays, and celebrations in New Baltimore, MI and surrounding St. Clair / Northern Macomb.",
 };
 
 export default function CustomOrdersPage() {

@@ -16,7 +16,7 @@ const steps = [
   },
   {
     title: "Meetup Delivery",
-    body: "She meets you in the Waterloo Region with your bake.",
+    body: "She meets you in St. Clair County or Northern Macomb with your bake.",
     icon: "4",
   },
 ];
