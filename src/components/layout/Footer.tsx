@@ -90,16 +90,6 @@ export function Footer() {
                   Facebook / {SOCIAL_LINKS.facebook.handle}
                 </a>
               </li>
-              <li>
-                <a
-                  href={SOCIAL_LINKS.instagram.href}
-                  className="text-foreground/85 no-underline hover:text-accent"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Instagram {SOCIAL_LINKS.instagram.handle}
-                </a>
-              </li>
             </ul>
           </div>
         </div>

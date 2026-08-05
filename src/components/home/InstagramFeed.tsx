@@ -16,25 +16,16 @@ export function InstagramFeed() {
     <section className="py-16 md:py-20">
       <div className="container-site">
         <div className="mb-8 text-center">
-          <h2 className="section-title">Follow Along</h2>
+          <h2 className="section-title">Follow Along on Facebook</h2>
           <p className="mt-3 text-sm text-muted">
-            A peek at recent bakes — follow on{" "}
+            A peek at recent bakes —{" "}
             <a
               href={SOCIAL_LINKS.facebook.href}
               target="_blank"
               rel="noreferrer"
               className="text-accent hover:underline"
             >
-              Facebook
-            </a>{" "}
-            or{" "}
-            <a
-              href={SOCIAL_LINKS.instagram.href}
-              target="_blank"
-              rel="noreferrer"
-              className="text-accent hover:underline"
-            >
-              Instagram {SOCIAL_LINKS.instagram.handle}
+              follow Cassie&apos;s Customs on Facebook
             </a>
             .
           </p>

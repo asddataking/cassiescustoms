@@ -80,10 +80,7 @@ const organizationJsonLd = {
     addressCountry: "US",
   },
   areaServed: ["St. Clair County, MI", "Northern Macomb County, MI"],
-  sameAs: [
-    "https://www.facebook.com/cassiescustoms99",
-    "https://instagram.com/cassies.customs",
-  ],
+  sameAs: ["https://www.facebook.com/cassiescustoms99"],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

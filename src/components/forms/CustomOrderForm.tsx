@@ -125,7 +125,7 @@ export function CustomOrderForm() {
             id="inspiration"
             name="inspiration"
             className="textarea"
-            placeholder="Colors, theme, allergies, Instagram inspo links…"
+            placeholder="Colors, theme, allergies, inspiration links…"
           />
         </div>
       </div>
