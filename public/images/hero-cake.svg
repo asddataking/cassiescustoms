@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Chocolate drip cake">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1210"/>
+      <stop offset="100%" stop-color="#0c0e0e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#548c8c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#548c8c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  
+  <ellipse cx="400" cy="780" rx="160" ry="28" fill="#2a2220"/>
+  <rect x="360" y="760" width="80" height="40" fill="#3a3230"/>
+  <rect x="250" y="520" width="300" height="240" rx="8" fill="#3b241c"/>
+  <rect x="270" y="360" width="260" height="170" rx="8" fill="#4a2e22"/>
+  <path d="M270 360c20 40 40 55 70 40s50-10 80 20 55 30 90-5 50-35 70-20v40H270z" fill="#2a1812"/>
+  <path d="M300 360c10 70 20 120 20 180M380 360c5 80 10 130 8 190M470 360c-5 75 0 125 10 185" stroke="#6b3b28" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="320" cy="340" r="18" fill="#2c1812"/><circle cx="400" cy="330" r="20" fill="#321c14"/><circle cx="470" cy="345" r="16" fill="#2c1812"/>
+  <circle cx="320" cy="340" r="8" fill="#548c8c" opacity=".5"/><circle cx="400" cy="330" r="9" fill="#548c8c" opacity=".45"/>
+
+  <text x="400" y="920" text-anchor="middle" fill="#a8b0b0" font-family="Georgia, serif" font-size="28">Chocolate drip cake</text>
+</svg>

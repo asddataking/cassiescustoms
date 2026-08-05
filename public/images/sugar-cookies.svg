@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Sugar cookies">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1210"/>
+      <stop offset="100%" stop-color="#0c0e0e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#548c8c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#548c8c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  
+  <circle cx="300" cy="420" r="100" fill="#f3ebe3" stroke="#548c8c" stroke-width="10"/>
+  <circle cx="500" cy="480" r="90" fill="#f3ebe3" stroke="#c45c5c" stroke-width="10"/>
+  <circle cx="400" cy="620" r="80" fill="#f3ebe3" stroke="#c9a227" stroke-width="10"/>
+  <path d="M300 390c10 20 20 30 0 50M290 420h20" stroke="#548c8c" stroke-width="4" fill="none"/>
+
+  <text x="400" y="920" text-anchor="middle" fill="#a8b0b0" font-family="Georgia, serif" font-size="28">Sugar cookies</text>
+</svg>

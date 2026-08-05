@@ -1,0 +1,278 @@
+export type ProductCategory =
+  | "cakes"
+  | "cupcakes"
+  | "cookies"
+  | "treat-boxes";
+
+export type ProductOption = {
+  id: string;
+  label: string;
+  values: string[];
+};
+
+export type Product = {
+  slug: string;
+  name: string;
+  priceCad: number;
+  category: ProductCategory;
+  description: string;
+  shortDescription: string;
+  images: string[];
+  options: ProductOption[];
+  leadTimeDays: number;
+  featured: boolean;
+  serves?: string;
+};
+
+export const CATEGORIES: { id: ProductCategory | "all"; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "cakes", label: "Cakes" },
+  { id: "cupcakes", label: "Cupcakes" },
+  { id: "cookies", label: "Cookies" },
+  { id: "treat-boxes", label: "Treat Boxes" },
+];
+
+export const products: Product[] = [
+  {
+    slug: "classic-cupcakes",
+    name: "Classic Cupcakes",
+    priceCad: 24,
+    category: "cupcakes",
+    shortDescription: "A dozen soft cupcakes with swirl frosting.",
+    description:
+      "A dozen bakery-style cupcakes made from scratch in Cassie’s home kitchen. Choose your cake and frosting flavors — perfect for birthdays, office treats, or just because.",
+    images: ["/images/cupcakes.svg"],
+    options: [
+      {
+        id: "flavor",
+        label: "Cake flavor",
+        values: ["Vanilla", "Chocolate", "Red Velvet", "Lemon"],
+      },
+      {
+        id: "frosting",
+        label: "Frosting",
+        values: ["Vanilla Buttercream", "Chocolate", "Cream Cheese", "Salted Caramel"],
+      },
+      {
+        id: "quantity",
+        label: "Quantity",
+        values: ["Half dozen (+$0)", "Dozen"],
+      },
+    ],
+    leadTimeDays: 3,
+    featured: true,
+    serves: "6–12 people",
+  },
+  {
+    slug: "chocolate-chip-cookies",
+    name: "Chocolate Chip Cookies",
+    priceCad: 18,
+    category: "cookies",
+    shortDescription: "A dozen chewy, golden chocolate chip cookies.",
+    description:
+      "Thick, chewy chocolate chip cookies baked the day of your meetup. Made with brown butter notes and plenty of chocolate. A crowd favorite for gift boxes and casual orders.",
+    images: ["/images/cookies.svg"],
+    options: [
+      {
+        id: "quantity",
+        label: "Quantity",
+        values: ["Half dozen", "Dozen"],
+      },
+      {
+        id: "style",
+        label: "Style",
+        values: ["Classic", "Extra chocolate", "Sea salt finish"],
+      },
+    ],
+    leadTimeDays: 2,
+    featured: true,
+    serves: "6–12 people",
+  },
+  {
+    slug: "custom-celebration-cake",
+    name: "Custom Celebration Cake",
+    priceCad: 55,
+    category: "cakes",
+    shortDescription: "A personalized celebration cake starting at $55.",
+    description:
+      "A made-to-order celebration cake for birthdays, anniversaries, and special moments. Base price covers a standard 6\" round cake — share your vision and Cassie will confirm sizing, design, and final pricing before baking.",
+    images: ["/images/celebration-cake.svg"],
+    options: [
+      {
+        id: "size",
+        label: "Size",
+        values: ['6" round (serves 8–10)', '8" round (serves 12–16)', "Two-tier (custom quote)"],
+      },
+      {
+        id: "flavor",
+        label: "Flavor",
+        values: ["Vanilla bean", "Chocolate fudge", "Marble", "Red velvet"],
+      },
+      {
+        id: "finish",
+        label: "Finish",
+        values: ["Smooth buttercream", "Semi-naked", "Drip + truffles", "Floral accents"],
+      },
+    ],
+    leadTimeDays: 7,
+    featured: true,
+    serves: "8–16+ people",
+  },
+  {
+    slug: "treat-boxes",
+    name: "Treat Boxes",
+    priceCad: 28,
+    category: "treat-boxes",
+    shortDescription: "An assortment of cookies, bites, and mini sweets.",
+    description:
+      "A curated box of homemade treats — cookies, mini brownies, and seasonal bites. Ideal for gifting, hostess presents, or sharing at a small gathering.",
+    images: ["/images/treat-box.svg"],
+    options: [
+      {
+        id: "size",
+        label: "Box size",
+        values: ["Small", "Medium", "Large"],
+      },
+      {
+        id: "preference",
+        label: "Preference",
+        values: ["Mixed favorites", "Cookie focused", "Chocolate focused", "Surprise me"],
+      },
+    ],
+    leadTimeDays: 3,
+    featured: true,
+    serves: "2–6 people",
+  },
+  {
+    slug: "vanilla-layer-cake",
+    name: "Vanilla Layer Cake",
+    priceCad: 48,
+    category: "cakes",
+    shortDescription: "Soft vanilla layers with silky buttercream.",
+    description:
+      "A classic vanilla layer cake with light, fluffy crumb and smooth buttercream. Available as a clean finish or with simple piping — a reliable go-to for any celebration.",
+    images: ["/images/vanilla-cake.svg"],
+    options: [
+      {
+        id: "size",
+        label: "Size",
+        values: ['6" round', '8" round'],
+      },
+      {
+        id: "frosting",
+        label: "Frosting",
+        values: ["Vanilla", "Chocolate", "Berry buttercream"],
+      },
+    ],
+    leadTimeDays: 5,
+    featured: false,
+    serves: "8–16 people",
+  },
+  {
+    slug: "brownie-bites",
+    name: "Brownie Bites",
+    priceCad: 20,
+    category: "cookies",
+    shortDescription: "Fudgy bite-size brownies, boxed by the dozen.",
+    description:
+      "Rich, fudgy brownie bites with a crackly top. Perfect for dessert tables, kids’ parties, or adding to a treat box order.",
+    images: ["/images/brownies.svg"],
+    options: [
+      {
+        id: "quantity",
+        label: "Quantity",
+        values: ["Dozen", "Two dozen"],
+      },
+      {
+        id: "topping",
+        label: "Topping",
+        values: ["Plain", "Sea salt", "Chocolate drizzle"],
+      },
+    ],
+    leadTimeDays: 2,
+    featured: false,
+    serves: "6–12 people",
+  },
+  {
+    slug: "sugar-cookie-dozen",
+    name: "Decorated Sugar Cookies",
+    priceCad: 32,
+    category: "cookies",
+    shortDescription: "A dozen iced sugar cookies with custom designs.",
+    description:
+      "Soft sugar cookies finished with royal icing. Share a theme or color palette and Cassie will decorate a dozen to match — great for showers, birthdays, and holidays.",
+    images: ["/images/sugar-cookies.svg"],
+    options: [
+      {
+        id: "theme",
+        label: "Theme",
+        values: ["Birthday", "Floral", "Seasonal", "Custom (describe in notes)"],
+      },
+      {
+        id: "quantity",
+        label: "Quantity",
+        values: ["Dozen"],
+      },
+    ],
+    leadTimeDays: 5,
+    featured: false,
+    serves: "6–12 people",
+  },
+  {
+    slug: "mini-cupcake-box",
+    name: "Mini Cupcake Box",
+    priceCad: 22,
+    category: "cupcakes",
+    shortDescription: "Two dozen mini cupcakes in mixed flavors.",
+    description:
+      "Bite-size cupcakes with piped frosting — ideal for dessert tables and kids’ parties. Includes a mix of vanilla and chocolate unless you request otherwise.",
+    images: ["/images/mini-cupcakes.svg"],
+    options: [
+      {
+        id: "mix",
+        label: "Flavor mix",
+        values: ["Vanilla & chocolate", "All vanilla", "All chocolate", "Assorted"],
+      },
+    ],
+    leadTimeDays: 3,
+    featured: false,
+    serves: "10–20 people",
+  },
+];
+
+export function getProduct(slug: string): Product | undefined {
+  return products.find((product) => product.slug === slug);
+}
+
+export function getFeaturedProducts(): Product[] {
+  return products.filter((product) => product.featured);
+}
+
+export function getProductsByCategory(category: ProductCategory | "all"): Product[] {
+  if (category === "all") return products;
+  return products.filter((product) => product.category === category);
+}
+
+export function searchProducts(query: string): Product[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return products;
+  return products.filter(
+    (product) =>
+      product.name.toLowerCase().includes(q) ||
+      product.description.toLowerCase().includes(q) ||
+      product.category.includes(q),
+  );
+}
+
+export function getDefaultOptions(product: Product): Record<string, string> {
+  return Object.fromEntries(
+    product.options.map((option) => [option.id, option.values[0] ?? ""]),
+  );
+}
+
+export function maxLeadTimeDays(slugs: string[]): number {
+  return slugs.reduce((max, slug) => {
+    const product = getProduct(slug);
+    return Math.max(max, product?.leadTimeDays ?? 0);
+  }, 0);
+}
