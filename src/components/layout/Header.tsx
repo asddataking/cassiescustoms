@@ -73,7 +73,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/80 bg-background/90 backdrop-blur-md">
-      <div className="container-site flex h-16 items-center justify-between gap-4 md:h-[4.5rem]">
+      <div className="container-site flex h-[4.25rem] items-center justify-between gap-4 md:h-[5rem]">
         <Logo />
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Logo } from "@/components/layout/AnnouncementBar";
 
@@ -6,27 +7,13 @@ export function FooterCta() {
     <section className="bg-accent text-background">
       <div className="container-site flex flex-col items-start justify-between gap-6 py-10 md:flex-row md:items-center md:py-12">
         <div className="flex items-start gap-4 md:items-center">
-          <svg
-            width="40"
-            height="40"
-            viewBox="0 0 34 34"
-            fill="none"
-            aria-hidden
-            className="mt-1 shrink-0 md:mt-0"
-          >
-            <path
-              d="M17 6c1.2 2.8 1.5 4.6.8 5.4-.6.7-1.8.4-2.4-.5"
-              stroke="currentColor"
-              strokeWidth="1.4"
-              strokeLinecap="round"
-            />
-            <path
-              d="M10 16.5h14c.4 0 .7.4.6.8l-1.6 8.2a2 2 0 0 1-2 1.6H13a2 2 0 0 1-2-1.6l-1.6-8.2a.6.6 0 0 1 .6-.8Z"
-              stroke="currentColor"
-              strokeWidth="1.4"
-              strokeLinejoin="round"
-            />
-          </svg>
+          <Image
+            src="/brand/mark.png"
+            alt=""
+            width={40}
+            height={40}
+            className="mt-1 h-10 w-10 shrink-0 brightness-0 md:mt-0"
+          />
           <div>
             <p className="font-serif text-2xl leading-snug md:text-3xl">
               Ready to order? Send Cassie an inquiry.
