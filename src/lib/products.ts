@@ -206,7 +206,7 @@ export const products: Product[] = [
       },
     ],
     leadTimeDays: 3,
-    featured: true,
+    featured: false,
     serves: "2–6 people",
   },
   {
