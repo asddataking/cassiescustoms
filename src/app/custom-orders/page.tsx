@@ -15,7 +15,8 @@ export default function CustomOrdersPage() {
         <p className="mt-4 text-sm leading-relaxed text-muted md:text-base">
           Dreaming of a one-of-a-kind cake? Share the occasion, servings, flavors,
           and inspiration. Cassie will follow up with a quote, payment details, and
-          meetup plan — this is a home bakery, not a walk-in shop.
+          pickup plan — this is a home bakery, not a walk-in shop. You&apos;ll get
+          the pickup address after your order is confirmed.
         </p>
       </div>
       <CustomOrderForm />

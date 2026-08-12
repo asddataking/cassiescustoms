@@ -11,12 +11,12 @@ const steps = [
   },
   {
     title: "Cassie Confirms",
-    body: "She follows up to finalize details, pricing, and payment.",
+    body: "She finalizes details, pricing, and payment — then shares the pickup address.",
     icon: "3",
   },
   {
-    title: "Meetup Delivery",
-    body: "She meets you in St. Clair County or Northern Macomb with your bake.",
+    title: "Customer Pickup",
+    body: "Pick up your bake at the address Cassie sends once your order is confirmed.",
     icon: "4",
   },
 ];

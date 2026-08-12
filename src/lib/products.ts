@@ -70,7 +70,7 @@ export const products: Product[] = [
     category: "cookies",
     shortDescription: "A dozen chewy, golden chocolate chip cookies.",
     description:
-      "Thick, chewy chocolate chip cookies baked the day of your meetup. Made with brown butter notes and plenty of chocolate. A crowd favorite for gift boxes and casual orders.",
+      "Thick, chewy chocolate chip cookies baked the day of your pickup. Made with brown butter notes and plenty of chocolate. A crowd favorite for gift boxes and casual orders.",
     images: ["/images/cookies.svg"],
     options: [
       {

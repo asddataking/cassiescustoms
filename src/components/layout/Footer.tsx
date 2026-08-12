@@ -41,7 +41,7 @@ export function Footer() {
               Custom cakes, cupcakes, cookies, and treat boxes made from home in
               New Baltimore, MI — serving St. Clair County and Northern Macomb.
               Browse the menu, send an inquiry — Cassie takes over the sale and
-              meets you with your bake.
+              arranges customer pickup after your order is confirmed.
             </p>
           </div>
           <div>
@@ -73,7 +73,7 @@ export function Footer() {
             </p>
             <ul className="space-y-2 text-sm text-muted">
               <li>Based in New Baltimore, MI — not a walk-in shop</li>
-              <li>Meetup delivery across St. Clair &amp; Northern Macomb</li>
+              <li>Customer pickup — address shared after order confirmation</li>
               <li>No online checkout — inquire and Cassie follows up</li>
             </ul>
             <p className="mt-5 mb-3 text-[0.65rem] font-semibold tracking-[0.16em] text-muted uppercase">

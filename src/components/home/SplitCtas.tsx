@@ -9,19 +9,19 @@ export function SplitCtas() {
           <div className="relative min-h-[240px]">
             <Image
               src="/images/products/croissants-box.jpg"
-              alt="Boxed gourmet treats ready for meetup delivery"
+              alt="Boxed gourmet treats ready for customer pickup"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 25vw"
             />
           </div>
           <div className="flex flex-col justify-center p-8">
-            <h2 className="font-serif text-2xl md:text-3xl">Local Meetup Delivery</h2>
+            <h2 className="font-serif text-2xl md:text-3xl">Customer Pickup</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted">
-              This isn&apos;t a walk-in bakery. All orders are for meetup delivery from
-              New Baltimore, MI — serving St. Clair County and Northern Macomb.
-              Cassie brings your order and meets you at an
-              agreed spot.
+              This isn&apos;t a walk-in bakery. All orders are for customer pickup
+              in New Baltimore, MI — serving St. Clair County and Northern Macomb.
+              You&apos;ll get the pickup address only after Cassie confirms your
+              order.
             </p>
             <Link href="/faq" className="btn btn-outline mt-6 self-start">
               Learn more

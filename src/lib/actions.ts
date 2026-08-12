@@ -19,7 +19,6 @@ export type ProductInquiryInput = {
   email: string;
   phone: string;
   preferredDate: string;
-  meetupArea: string;
   notes: string;
 };
 
@@ -59,7 +58,10 @@ export async function submitProductInquiry(
     { op: "ui.action", name: "Submit Product Inquiry" },
     async (span) => {
       span.setAttribute("inquiry.product", input.productSlug);
-      span.setAttribute("inquiry.meetup_area", input.meetupArea);
+      span.setAttribute(
+        "inquiry.preferred_date",
+        input.preferredDate || "flexible",
+      );
 
       try {
         if (!input.name.trim() || !isEmail(input.email) || !input.phone.trim()) {
@@ -85,12 +87,11 @@ export async function submitProductInquiry(
           ["Email", input.email],
           ["Phone", input.phone],
           [
-            "Preferred meetup date",
+            "Preferred pickup date",
             input.preferredDate
               ? formatDisplayDate(input.preferredDate)
               : "Flexible / TBD",
           ],
-          ["Meetup area", input.meetupArea || "—"],
           ["Notes / allergies", input.notes || "—"],
         ];
 
@@ -107,7 +108,7 @@ export async function submitProductInquiry(
           replyTo: input.email,
           html: `
             <h2>New product inquiry</h2>
-            <p>A customer inquired about <strong>${escapeHtml(input.productName)}</strong>. Take over the sale — confirm availability, pricing, payment, and meetup.</p>
+            <p>A customer inquired about <strong>${escapeHtml(input.productName)}</strong>. Take over the sale — confirm availability, pricing, payment, and customer pickup. Share the pickup address only after the order is confirmed.</p>
             <table>${rowsToHtml(details)}</table>
             ${optionsHtml ? `<p><strong>Options</strong><br/>${optionsHtml}</p>` : ""}
           `,
@@ -119,7 +120,7 @@ export async function submitProductInquiry(
           html: `
             <h2>Thanks, ${escapeHtml(input.name)}!</h2>
             <p>Cassie received your inquiry <strong>${escapeHtml(reference)}</strong> about <strong>${escapeHtml(input.productName)}</strong>.</p>
-            <p>She’ll email you shortly to confirm details, pricing, payment, and a meetup drop-off serving St. Clair County and Northern Macomb, MI.</p>
+            <p>She’ll email you shortly to confirm details, pricing, payment, and customer pickup in New Baltimore, MI. You’ll get the pickup address after your order is confirmed.</p>
             <p>— Cassie's Customs</p>
           `,
         });
@@ -175,7 +176,7 @@ export async function submitCustomOrder(
           replyTo: input.email,
           html: `
             <h2>Custom order inquiry</h2>
-            <p>Tagged as <code>custom-request</code>. Follow up to discuss design, pricing, payment, and meetup delivery.</p>
+            <p>Tagged as <code>custom-request</code>. Follow up to discuss design, pricing, payment, and customer pickup. Share the pickup address only after the order is confirmed.</p>
             <table>${rowsToHtml(details)}</table>
           `,
         });
@@ -186,7 +187,7 @@ export async function submitCustomOrder(
           html: `
             <h2>Thanks, ${escapeHtml(input.name)}!</h2>
             <p>Cassie received your custom order inquiry <strong>${escapeHtml(reference)}</strong> for your ${escapeHtml(input.occasion)}.</p>
-            <p>She’ll follow up to confirm design details, pricing, payment, and a meetup time serving St. Clair County and Northern Macomb, MI.</p>
+            <p>She’ll follow up to confirm design details, pricing, payment, and a pickup time in New Baltimore, MI. You’ll get the pickup address after your order is confirmed.</p>
             <p>— Cassie's Customs</p>
           `,
         });

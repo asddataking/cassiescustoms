@@ -9,13 +9,6 @@ import { submitProductInquiry } from "@/lib/actions";
 import { addDays, formatCad, toDateInputValue } from "@/lib/format";
 import { getDefaultOptions, type Product } from "@/lib/products";
 
-const AREAS = [
-  "New Baltimore",
-  "St. Clair / St. Clair Shores area",
-  "Northern Macomb (Chesterfield, New Haven, Richmond, etc.)",
-  "Other (describe in notes)",
-];
-
 export function ProductInquiryPanel({ product }: { product: Product }) {
   const router = useRouter();
   const defaults = useMemo(() => getDefaultOptions(product), [product]);
@@ -56,7 +49,8 @@ export function ProductInquiryPanel({ product }: { product: Product }) {
         <h2 className="font-serif text-2xl">Send an inquiry</h2>
         <p className="mt-2 text-sm text-muted">
           No online checkout — tell Cassie what you&apos;d like and she&apos;ll take
-          over the sale (pricing, payment, and meetup).
+          over the sale (pricing, payment, and pickup). The pickup address is
+          shared after your order is confirmed.
         </p>
 
         <form
@@ -81,7 +75,6 @@ export function ProductInquiryPanel({ product }: { product: Product }) {
                     email: String(form.get("email") || ""),
                     phone: String(form.get("phone") || ""),
                     preferredDate: String(form.get("preferredDate") || ""),
-                    meetupArea: String(form.get("meetupArea") || ""),
                     notes: String(form.get("notes") || ""),
                   });
 
@@ -174,9 +167,9 @@ export function ProductInquiryPanel({ product }: { product: Product }) {
                   autoComplete="tel"
                 />
               </div>
-              <div className="field">
+              <div className="field sm:col-span-2">
                 <label className="label" htmlFor="preferredDate">
-                  Preferred meetup date
+                  Preferred pickup date
                 </label>
                 <input
                   id="preferredDate"
@@ -186,25 +179,10 @@ export function ProductInquiryPanel({ product }: { product: Product }) {
                   min={minDate}
                 />
                 <p className="mt-2 text-xs text-muted">
-                  Suggested earliest: {minDate} (about {product.leadTimeDays} days lead time)
+                  Suggested earliest: {minDate} (about {product.leadTimeDays}{" "}
+                  days lead time). Pickup address is emailed after Cassie
+                  confirms your order.
                 </p>
-              </div>
-              <div className="field">
-                <label className="label" htmlFor="meetupArea">
-                  Meetup area
-                </label>
-                <select
-                  id="meetupArea"
-                  name="meetupArea"
-                  className="select"
-                  defaultValue="New Baltimore"
-                >
-                  {AREAS.map((area) => (
-                    <option key={area} value={area}>
-                      {area}
-                    </option>
-                  ))}
-                </select>
               </div>
               <div className="field sm:col-span-2">
                 <label className="label" htmlFor="notes">

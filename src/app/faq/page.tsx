@@ -4,21 +4,21 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Lead times, meetup delivery, allergens, and how inquiries work at Cassie's Customs in New Baltimore, MI.",
+    "Lead times, customer pickup, allergens, and how inquiries work at Cassie's Customs in New Baltimore, MI.",
 };
 
 const faqs = [
   {
     q: "Is this a physical bakery I can walk into?",
-    a: "No. Cassie's Customs is a home-based bakery in New Baltimore, MI. There is no retail storefront. You browse online, send an inquiry, and Cassie meets you with your product at an agreed location in St. Clair County or Northern Macomb.",
+    a: "No. Cassie's Customs is a home-based bakery in New Baltimore, MI. There is no retail storefront or public walk-in address. You browse online, send an inquiry, and pick up after Cassie confirms your order.",
   },
   {
     q: "Can I check out and pay on the website?",
-    a: "No online checkout. When you inquire about a treat, Cassie takes over the sale — she confirms availability, final pricing, payment, and meetup details by email.",
+    a: "No online checkout. When you inquire about a treat, Cassie takes over the sale — she confirms availability, final pricing, payment, and pickup details by email.",
   },
   {
-    q: "How does meetup delivery work?",
-    a: "Share a preferred meetup date and area (New Baltimore, St. Clair area, Northern Macomb communities like Chesterfield, New Haven, or Richmond, or nearby) in your inquiry. Cassie confirms a time and meeting place after reviewing your request.",
+    q: "How does customer pickup work?",
+    a: "Share a preferred pickup date in your inquiry. Once Cassie confirms your order, she'll email you the pickup address and arrange a time. The address is not listed publicly and is only shared after confirmation.",
   },
   {
     q: "What are typical lead times?",
@@ -30,11 +30,11 @@ const faqs = [
   },
   {
     q: "How do custom orders work?",
-    a: "Use the Custom Orders form to share occasion, servings, needed-by date, flavors, and inspiration. Cassie replies with availability, a quote, payment instructions, and meetup planning.",
+    a: "Use the Custom Orders form to share occasion, servings, needed-by date, flavors, and inspiration. Cassie replies with availability, a quote, payment instructions, and pickup planning — including the address after your order is confirmed.",
   },
   {
-    q: "Where do you deliver?",
-    a: "Meetup delivery is available from New Baltimore across St. Clair County and Northern Macomb. If you're nearby outside those areas, note that in your inquiry and Cassie will let you know if it works.",
+    q: "Where is pickup?",
+    a: "Customer pickup is in New Baltimore, MI, serving customers from St. Clair County and Northern Macomb. You'll receive the exact pickup address by email after Cassie confirms your order.",
   },
 ];
 

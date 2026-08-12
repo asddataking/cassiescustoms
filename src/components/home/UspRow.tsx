@@ -36,8 +36,8 @@ const usps = [
     ),
   },
   {
-    title: "Local Meetup Delivery",
-    body: "Cassie meets you across St. Clair County and Northern Macomb, MI.",
+    title: "Customer Pickup",
+    body: "Pick up in New Baltimore after Cassie confirms your order and shares the address.",
     icon: (
       <>
         <circle

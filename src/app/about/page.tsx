@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Meet Cassie — a home baker based in New Baltimore, MI, creating custom cakes and treats for St. Clair County and Northern Macomb meetup delivery.",
+    "Meet Cassie — a home baker based in New Baltimore, MI, creating custom cakes and treats for customer pickup serving St. Clair County and Northern Macomb.",
 };
 
 export default function AboutPage() {
@@ -35,7 +35,8 @@ export default function AboutPage() {
               serving St. Clair County and Northern Macomb. There isn&apos;t a
               shop to walk into — instead, you browse the menu online, send an
               inquiry, and Cassie takes over the sale. When your bake is ready,
-              she meets you at an agreed spot.
+              you pick it up — she&apos;ll share the address only after your
+              order is confirmed.
             </p>
             <p>
               Every cake, cupcake, cookie, and treat box is made in small batches
@@ -45,7 +46,7 @@ export default function AboutPage() {
             <p>
               Whether you need a dozen cookies for the office or a custom
               celebration cake, the process is simple: inquire online, Cassie
-              confirms pricing and payment, then brings your order to you.
+              confirms pricing and payment, then shares pickup details.
             </p>
           </div>
           <div className="mt-8 flex flex-wrap gap-3">

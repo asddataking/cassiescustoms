@@ -1,6 +1,6 @@
 # Cassie's Customs
 
-Home-based custom bakery storefront based in New Baltimore, MI, serving St. Clair County and Northern Macomb. Customers browse made-to-order treats and send an inquiry — Cassie takes over the sale (pricing, payment, meetup). There is no cart, checkout, or online payment.
+Home-based custom bakery storefront based in New Baltimore, MI, serving St. Clair County and Northern Macomb. Customers browse made-to-order treats and send an inquiry — Cassie takes over the sale (pricing, payment, customer pickup). Pickup address is shared after the order is confirmed. There is no cart, checkout, or online payment.
 
 ## Stack
 
@@ -32,9 +32,9 @@ Open [http://localhost:3000](http://localhost:3000).
 ## How ordering works
 
 1. Customer browses `/shop` and product pages
-2. They submit an inquiry (options + contact + preferred meetup)
+2. They submit an inquiry (options + contact + preferred pickup date)
 3. Cassie gets an email and replies to close the sale
-4. She meets them in St. Clair County or Northern Macomb with the bake
+4. After confirmation, she shares the pickup address and arranges pickup in New Baltimore
 
 Custom cakes use `/custom-orders`. General questions use `/contact`.
 

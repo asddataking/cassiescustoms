@@ -1,7 +1,7 @@
 const testimonials = [
   {
     quote:
-      "The celebration cake was stunning and tasted even better. Meetup was easy and stress-free.",
+      "The celebration cake was stunning and tasted even better. Pickup was easy and stress-free.",
     name: "Amanda R.",
   },
   {

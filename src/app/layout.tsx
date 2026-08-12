@@ -19,7 +19,7 @@ const playfair = Playfair_Display({
 });
 
 const siteDescription =
-  "Home-based custom bakery based in New Baltimore, MI, serving St. Clair County and Northern Macomb. Browse cakes, cupcakes, cookies, and treat boxes — inquire online and Cassie takes over the sale with meetup delivery.";
+  "Home-based custom bakery based in New Baltimore, MI, serving St. Clair County and Northern Macomb. Browse cakes, cupcakes, cookies, and treat boxes — inquire online and Cassie takes over the sale with customer pickup. Pickup address is shared after your order is confirmed.";
 
 export const metadata: Metadata = {
   title: {
