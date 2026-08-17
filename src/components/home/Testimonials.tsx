@@ -11,8 +11,8 @@ const testimonials = [
   },
   {
     quote:
-      "Cassie made our custom sugar cookies for a baby shower. Beautiful work and so personal.",
-    name: "Priya S.",
+      "That cake was for my granddaughter and it tasted as great as it looked. Thank you Cassie's Customs you did amazing job.",
+    name: "Lisa V.",
   },
 ];
 

@@ -39,9 +39,10 @@ export default function AboutPage() {
               order is confirmed.
             </p>
             <p>
-              Every cake, cupcake, cookie, and treat box is made in small batches
-              with quality ingredients and careful attention to the details that
-              make a celebration feel personal.
+              Every cake, cupcake, cookie, and treat box is proudly handmade from
+              scratch in small batches. Cassie is home of the stuffed cupcake,
+              with over 120 cupcake flavors, plus custom cakes — storybook sheet
+              cakes, two-tier themes, edible images, and signature buttercream.
             </p>
             <p>
               Whether you need a dozen cookies for the office or a custom

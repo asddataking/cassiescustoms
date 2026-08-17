@@ -2,13 +2,13 @@ import Image from "next/image";
 import { SOCIAL_LINKS } from "@/lib/social";
 
 const shots = [
+  "/images/products/cake-storybook.jpg",
+  "/images/products/cake-cow-print.jpg",
+  "/images/products/cake-back-to-school.jpg",
+  "/images/products/cupcakes-floral-box.jpg",
   "/images/products/cupcakes-market.jpg",
-  "/images/products/cupcakes-box-assorted.jpg",
   "/images/products/croissants-box.jpg",
-  "/images/products/cupcakes-packaged-rows.jpg",
-  "/images/products/croissants-closeup.jpg",
   "/images/products/cupcakes-pistachio-box.jpg",
-  "/images/products/cupcakes-display.jpg",
 ];
 
 export function InstagramFeed() {

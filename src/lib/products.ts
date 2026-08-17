@@ -38,20 +38,24 @@ export const products: Product[] = [
     name: "Classic Cupcakes",
     priceCad: 24,
     category: "cupcakes",
-    shortDescription: "A dozen soft cupcakes with swirl frosting.",
+    shortDescription: "A dozen cupcakes — Cassie offers 120+ flavors.",
     description:
-      "A dozen bakery-style cupcakes made from scratch in Cassie’s home kitchen. Choose your cake and frosting flavors — perfect for birthdays, office treats, or just because.",
-    images: ["/images/products/cupcakes-box-assorted.jpg", "/images/products/cupcakes-boxed.jpg"],
+      "A dozen bakery-style cupcakes made from scratch in Cassie’s home kitchen. She is known for 120+ cupcake flavors, so the list here is just a starting point — tell her what you are craving in your inquiry notes.",
+    images: [
+      "/images/products/cupcakes-floral-box.jpg",
+      "/images/products/cupcakes-box-assorted.jpg",
+      "/images/products/cupcakes-boxed.jpg",
+    ],
     options: [
       {
         id: "flavor",
         label: "Cake flavor",
-        values: ["Vanilla", "Chocolate", "Red Velvet", "Lemon"],
+        values: ["Vanilla", "Chocolate", "Yellow", "Ask about 120+ flavors (notes)"],
       },
       {
         id: "frosting",
         label: "Frosting",
-        values: ["Vanilla Buttercream", "Chocolate", "Cream Cheese", "Salted Caramel"],
+        values: ["Signature buttercream", "Vanilla Buttercream", "Chocolate", "Cream Cheese"],
       },
       {
         id: "quantity",
@@ -95,28 +99,47 @@ export const products: Product[] = [
     category: "cakes",
     shortDescription: "A personalized celebration cake starting at $55.",
     description:
-      "A made-to-order celebration cake for birthdays, anniversaries, and special moments. Base price covers a standard 6\" round cake — share your vision and Cassie will confirm sizing, design, and final pricing before baking.",
-    images: ["/images/celebration-cake.svg"],
+      "A made-to-order celebration cake for birthdays, teacher gifts, and themed parties. Cassie bakes 1/2 sheet storybook cakes and 8\" × 6\" two-tiers — vanilla, chocolate, yellow, or marble layers with signature buttercream or vanilla cheesecake filling. Edible wafer paper and edible images are available for custom themes. The listed price is a starting point for a standard 6\" round; sheet cakes, two-tiers, and specialty finishes are quoted before baking.",
+    images: [
+      "/images/products/cake-storybook.jpg",
+      "/images/products/cake-cow-print.jpg",
+      "/images/products/cake-back-to-school.jpg",
+    ],
     options: [
       {
         id: "size",
         label: "Size",
-        values: ['6" round (serves 8–10)', '8" round (serves 12–16)', "Two-tier (custom quote)"],
+        values: [
+          '6" round (serves 8–10)',
+          '8" round (serves 12–16)',
+          '8" × 6" two-tier (custom quote)',
+          "1/2 sheet (custom quote)",
+        ],
       },
       {
         id: "flavor",
         label: "Flavor",
-        values: ["Vanilla bean", "Chocolate fudge", "Marble", "Red velvet"],
+        values: ["Vanilla", "Chocolate", "Yellow", "Marble", "Mix of layers (notes)"],
+      },
+      {
+        id: "filling",
+        label: "Filling",
+        values: ["Signature buttercream", "Vanilla cheesecake", "Ask Cassie (notes)"],
       },
       {
         id: "finish",
         label: "Finish",
-        values: ["Smooth buttercream", "Semi-naked", "Drip + truffles", "Floral accents"],
+        values: [
+          "Smooth buttercream",
+          "Edible image",
+          "Edible wafer paper",
+          "Custom theme (notes)",
+        ],
       },
     ],
     leadTimeDays: 7,
     featured: true,
-    serves: "8–16+ people",
+    serves: "8–30+ people",
   },
   {
     slug: "stuffed-cupcakes",
@@ -125,7 +148,7 @@ export const products: Product[] = [
     category: "cupcakes",
     shortDescription: "Signature stuffed cupcakes with gourmet fillings and toppings.",
     description:
-      "Home of the stuffed cupcake — filled and finished with rotating gourmet toppings like pistachio chocolate, strawberry crunch, cookie butter, and more. Inquire for the current lineup.",
+      "Home of the stuffed cupcake — Cassie’s cottage-bakery signature. Filled and finished with rotating gourmet toppings like pistachio chocolate, strawberry crunch, cookie butter, and more. Inquire for the current lineup, or ask about her 120+ cupcake flavors.",
     images: [
       "/images/products/cupcakes-market.jpg",
       "/images/products/cupcakes-display.jpg",
@@ -164,6 +187,7 @@ export const products: Product[] = [
       "/images/products/croissants-box.jpg",
       "/images/products/croissants-closeup.jpg",
       "/images/products/croissants-cream.jpg",
+      "/images/products/croissants-filled.jpg",
     ],
     options: [
       {
@@ -216,7 +240,7 @@ export const products: Product[] = [
     category: "cakes",
     shortDescription: "Soft vanilla layers with silky buttercream.",
     description:
-      "A classic vanilla layer cake with light, fluffy crumb and smooth buttercream. Available as a clean finish or with simple piping — a reliable go-to for any celebration.",
+      "A classic vanilla layer cake with light, fluffy crumb and Cassie’s signature buttercream. Available as a clean finish or with simple piping — a reliable go-to when you want vanilla through and through. Vanilla cheesecake filling is available on custom two-tier orders.",
     images: ["/images/vanilla-cake.svg"],
     options: [
       {

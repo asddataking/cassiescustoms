@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How does customer pickup work?",
-    a: "Share a preferred pickup date in your inquiry. Once Cassie confirms your order, she'll email you the pickup address and arrange a time. The address is not listed publicly and is only shared after confirmation.",
+    a: "Share a preferred pickup date in your inquiry. Once Cassie confirms your order, she'll email you the pickup address and arrange a time. The address is not listed publicly and is only shared after confirmation. Two-tier and larger cakes need at least 18 inches of flat floor space in the car — never on a seat or in someone's lap.",
   },
   {
     q: "What are typical lead times?",
@@ -35,6 +35,14 @@ const faqs = [
   {
     q: "Where is pickup?",
     a: "Customer pickup is in New Baltimore, MI, serving customers from St. Clair County and Northern Macomb. You'll receive the exact pickup address by email after Cassie confirms your order.",
+  },
+  {
+    q: "How should I transport a two-tier cake?",
+    a: "Two-tier and larger cakes are heavy, and the boxes are even bigger. Plan on at least 18 inches of flat floor space in your car. Cakes should always ride on the floor — never on a seat or in a lap, and don't set anything on the seat in front of the cake.",
+  },
+  {
+    q: "How many cupcake flavors do you offer?",
+    a: "Cassie offers over 120 cupcake flavors and is home of the stuffed cupcake. Use the flavor notes on your inquiry if you don't see what you want on the menu — she'll confirm what's available for your pickup date.",
   },
 ];
 

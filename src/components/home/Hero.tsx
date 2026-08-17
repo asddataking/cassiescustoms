@@ -11,11 +11,11 @@ export function Hero() {
             <span className="text-accent italic">made for you.</span>
           </h1>
           <p className="mt-5 max-w-md text-base leading-relaxed text-muted md:text-lg">
-            Cakes, cupcakes, cookies and more — made from home with quality
-            ingredients and lots of care. Browse the menu, send an inquiry, and
-            Cassie takes it from there with customer pickup in New Baltimore, MI
-            (St. Clair County &amp; Northern Macomb). Pickup address is shared
-            after your order is confirmed.
+            Home of the stuffed cupcake, with over 120 flavors, plus custom cakes
+            made from scratch. Browse the menu, send an inquiry, and Cassie takes
+            it from there with customer pickup in New Baltimore, MI (St. Clair
+            County &amp; Northern Macomb). Pickup address is shared after your
+            order is confirmed.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/shop" className="btn btn-primary">
