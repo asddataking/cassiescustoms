@@ -87,7 +87,7 @@ export function CustomOrderForm() {
             id="servings"
             name="servings"
             className="input"
-            placeholder="e.g. 20–25"
+            placeholder="e.g. 8×6 two-tier, 1/2 sheet, 20–25 servings"
           />
         </div>
         <div className="field sm:col-span-2">
@@ -114,7 +114,7 @@ export function CustomOrderForm() {
             id="flavorIdeas"
             name="flavorIdeas"
             className="textarea"
-            placeholder="Cake flavors, fillings, frosting preferences…"
+            placeholder="Vanilla, chocolate, yellow, marble… signature buttercream or vanilla cheesecake filling…"
           />
         </div>
         <div className="field sm:col-span-2">

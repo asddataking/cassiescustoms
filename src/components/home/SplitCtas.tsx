@@ -21,7 +21,8 @@ export function SplitCtas() {
               This isn&apos;t a walk-in bakery. All orders are for customer pickup
               in New Baltimore, MI — serving St. Clair County and Northern Macomb.
               You&apos;ll get the pickup address only after Cassie confirms your
-              order.
+              order. Two-tier cakes need at least 18 inches of flat floor space in
+              the car.
             </p>
             <Link href="/faq" className="btn btn-outline mt-6 self-start">
               Learn more
@@ -32,8 +33,8 @@ export function SplitCtas() {
         <article className="grid overflow-hidden bg-surface md:grid-cols-2">
           <div className="relative min-h-[240px] md:order-2">
             <Image
-              src="/images/products/cupcakes-packaged-rows.jpg"
-              alt="Rows of custom Cassie's Customs cupcakes"
+              src="/images/products/cake-storybook.jpg"
+              alt="Custom storybook birthday cake from Cassie's Customs"
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 25vw"

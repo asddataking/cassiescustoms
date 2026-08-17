@@ -1,7 +1,7 @@
 const usps = [
   {
     title: "Made From Home",
-    body: "Small-batch bakes from Cassie’s home kitchen — not a storefront.",
+    body: "Home cottage bakery — stuffed cupcakes, 120+ flavors, and custom cakes made from scratch.",
     icon: (
       <path
         d="M4 12.5 12 5l8 7.5M6.5 11v8h11v-8"

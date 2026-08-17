@@ -220,16 +220,45 @@ export function ProductInquiryPanel({ product }: { product: Product }) {
 }
 
 export function ProductGallery({ product }: { product: Product }) {
+  const [active, setActive] = useState(0);
+  const current = product.images[active] ?? product.images[0];
+
   return (
-    <div className="relative aspect-[4/5] overflow-hidden bg-surface-elevated lg:sticky lg:top-28">
-      <Image
-        src={product.images[0]}
-        alt={product.name}
-        fill
-        priority
-        className="object-cover"
-        sizes="(max-width: 768px) 100vw, 50vw"
-      />
+    <div className="lg:sticky lg:top-28">
+      <div className="relative aspect-[4/5] overflow-hidden bg-surface-elevated">
+        <Image
+          src={current}
+          alt={product.name}
+          fill
+          priority
+          className="object-cover"
+          sizes="(max-width: 768px) 100vw, 50vw"
+        />
+      </div>
+      {product.images.length > 1 ? (
+        <div className="mt-3 grid grid-cols-4 gap-2">
+          {product.images.map((src, index) => (
+            <button
+              key={src}
+              type="button"
+              onClick={() => setActive(index)}
+              aria-label={`View photo ${index + 1} of ${product.name}`}
+              aria-current={index === active}
+              className={`relative aspect-square overflow-hidden border ${
+                index === active ? "border-accent" : "border-transparent"
+              }`}
+            >
+              <Image
+                src={src}
+                alt=""
+                fill
+                className="object-cover"
+                sizes="120px"
+              />
+            </button>
+          ))}
+        </div>
+      ) : null}
     </div>
   );
 }
